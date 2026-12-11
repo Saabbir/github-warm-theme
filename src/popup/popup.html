@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitHub Warm Theme</title>
+    <link rel="stylesheet" href="./popup.css" />
+  </head>
+  <body>
+    <main class="popup-shell" id="popup-shell">
+      <header class="popup-header">
+        <div class="brand">
+          <img
+            src="/icons/icon-48.png"
+            alt=""
+            width="28"
+            height="28"
+            class="brand-icon"
+          />
+          <div class="brand-text">
+            <h1 class="brand-title">GitHub Warm Theme</h1>
+            <p class="brand-subtitle" id="status-pill" data-enabled="true">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="status-text">Warm Paper active</span>
+            </p>
+          </div>
+        </div>
+
+        <label class="switch-control" for="theme-toggle" aria-label="Enable GitHub Warm Theme">
+          <input
+            id="theme-toggle"
+            type="checkbox"
+            role="switch"
+            class="switch-input"
+            checked
+          />
+          <span class="switch-track" aria-hidden="true">
+            <span class="switch-thumb"></span>
+          </span>
+        </label>
+      </header>
+
+      <section class="preview-card" aria-label="Active theme preview">
+        <div class="preview-header">
+          <div>
+            <span class="section-label">Active Palette</span>
+            <h2 class="theme-name" id="preview-theme-name">Warm Paper</h2>
+          </div>
+          <span class="scheme-badge" id="preview-scheme-badge">Light</span>
+        </div>
+
+        <p class="theme-description" id="preview-theme-description">
+          Soft ivory and parchment surfaces with warm charcoal text and terracotta accents.
+        </p>
+
+        <!-- Mini UI mockup showing the warm surface hierarchy -->
+        <div class="mini-github" id="mini-github" aria-hidden="true">
+          <div class="mini-nav">
+            <span class="mini-dot"></span>
+            <span class="mini-bar-short"></span>
+            <span class="mini-pill"></span>
+          </div>
+          <div class="mini-body">
+            <div class="mini-card">
+              <div class="mini-line-title"></div>
+              <div class="mini-code">
+                <span class="mini-code-accent"></span>
+                <span class="mini-code-line"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="swatch-row" id="swatch-row" aria-label="Theme colour swatches"></div>
+      </section>
+
+      <section class="theme-selector" aria-label="Theme variations">
+        <div class="selector-header">
+          <span class="section-label">Theme Variation</span>
+          <span class="selector-hint">Extensible presets</span>
+        </div>
+        <div class="theme-grid" id="theme-grid" role="radiogroup" aria-label="Choose a warm theme"></div>
+      </section>
+
+      <footer class="popup-footer">
+        <span class="footer-tagline">A warmer GitHub experience.</span>
+        <span class="footer-version" id="extension-version">v1.0.0</span>
+      </footer>
+    </main>
+
+    <script type="module" src="./popup.ts"></script>
+  </body>
+</html>

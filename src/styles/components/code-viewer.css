@@ -1,0 +1,215 @@
+/*
+ * GitHub Warm Theme — Code Viewer, Inline Code, Editor & Diff Viewer
+ */
+
+/* File & Blob Containers */
+html[data-gh-warm-theme] .file,
+html[data-gh-warm-theme] .file-box,
+html[data-gh-warm-theme] .react-blob-header-edit-and-raw-actions,
+html[data-gh-warm-theme] [data-testid="blob-header"] {
+  background-color: var(--ghwt-bg-secondary);
+  border-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .file-header,
+html[data-gh-warm-theme] .blob-wrapper,
+html[data-gh-warm-theme] .react-code-lines-container,
+html[data-gh-warm-theme] [data-testid="code-lines-container"] {
+  background-color: var(--ghwt-code-bg);
+  border-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .file-header {
+  background-color: var(--ghwt-bg-secondary);
+  border-bottom-color: var(--ghwt-border);
+}
+
+/* Code Viewer Backgrounds & Line Numbers (Classic + React Blob View) */
+html[data-gh-warm-theme] table.highlight,
+html[data-gh-warm-theme] .highlight,
+html[data-gh-warm-theme] .react-code-lines,
+html[data-gh-warm-theme] .react-file-line,
+html[data-gh-warm-theme] td.blob-code,
+html[data-gh-warm-theme] td.blob-code-inner {
+  background-color: var(--ghwt-code-bg);
+  color: var(--ghwt-text-primary);
+}
+
+html[data-gh-warm-theme] td.blob-num,
+html[data-gh-warm-theme] .react-line-numbers,
+html[data-gh-warm-theme] .react-line-number {
+  background-color: var(--ghwt-code-gutter-bg);
+  color: var(--ghwt-text-secondary);
+  border-right-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] td.blob-num:hover,
+html[data-gh-warm-theme] .react-line-number:hover {
+  color: var(--ghwt-text-primary);
+}
+
+/* Selected / Highlighted Lines */
+html[data-gh-warm-theme] td.blob-code.highlighted,
+html[data-gh-warm-theme] td.blob-num.highlighted,
+html[data-gh-warm-theme] .react-file-line.highlighted-line,
+html[data-gh-warm-theme] .react-line-number.highlighted-line,
+html[data-gh-warm-theme] tr.highlighted td {
+  background-color: var(--ghwt-code-line-highlight);
+}
+
+/* CodeMirror (GitHub Web Editor / Gist Editor) */
+html[data-gh-warm-theme] .cm-editor,
+html[data-gh-warm-theme] .CodeMirror {
+  background-color: var(--ghwt-code-bg);
+  color: var(--ghwt-text-primary);
+}
+
+html[data-gh-warm-theme] .cm-gutters,
+html[data-gh-warm-theme] .CodeMirror-gutters {
+  background-color: var(--ghwt-code-gutter-bg);
+  color: var(--ghwt-text-secondary);
+  border-right: 1px solid var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .cm-activeLine,
+html[data-gh-warm-theme] .CodeMirror-activeline-background {
+  background-color: var(--ghwt-code-line-highlight);
+}
+
+html[data-gh-warm-theme] .cm-selectionBackground,
+html[data-gh-warm-theme] .CodeMirror-selected {
+  background-color: var(--ghwt-code-selection);
+}
+
+/* Inline Code & Markdown Code Blocks */
+html[data-gh-warm-theme] .markdown-body code,
+html[data-gh-warm-theme] .markdown-body tt,
+html[data-gh-warm-theme] .comment-body code,
+html[data-gh-warm-theme] code.inline-code {
+  background-color: var(--ghwt-code-bg);
+  color: var(--ghwt-text-primary);
+  border: 1px solid rgba(56, 51, 45, 0.08);
+}
+
+html[data-gh-warm-theme] .markdown-body pre,
+html[data-gh-warm-theme] .markdown-body .highlight pre,
+html[data-gh-warm-theme] .comment-body pre,
+html[data-gh-warm-theme] .snippet-clipboard-content pre {
+  background-color: var(--ghwt-code-bg);
+  color: var(--ghwt-text-primary);
+  border: 1px solid var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .markdown-body pre code,
+html[data-gh-warm-theme] .comment-body pre code {
+  background-color: transparent;
+  border: none;
+}
+
+/* Diff Viewer — Additions, Deletions & Hunks */
+html[data-gh-warm-theme] .diff-table,
+html[data-gh-warm-theme] .blob-wrapper-embedded {
+  background-color: var(--ghwt-code-bg);
+}
+
+html[data-gh-warm-theme] td.blob-code-addition {
+  background-color: var(--ghwt-diff-add-line);
+  color: var(--ghwt-text-primary);
+}
+
+html[data-gh-warm-theme] td.blob-num-addition {
+  background-color: var(--ghwt-diff-add-num);
+  color: var(--ghwt-diff-add-fg);
+  border-right-color: rgba(74, 102, 66, 0.25);
+}
+
+html[data-gh-warm-theme] td.blob-code-addition .x {
+  background-color: var(--ghwt-diff-add-word);
+}
+
+html[data-gh-warm-theme] td.blob-code-deletion {
+  background-color: var(--ghwt-diff-del-line);
+  color: var(--ghwt-text-primary);
+}
+
+html[data-gh-warm-theme] td.blob-num-deletion {
+  background-color: var(--ghwt-diff-del-num);
+  color: var(--ghwt-diff-del-fg);
+  border-right-color: rgba(160, 70, 58, 0.25);
+}
+
+html[data-gh-warm-theme] td.blob-code-deletion .x {
+  background-color: var(--ghwt-diff-del-word);
+}
+
+html[data-gh-warm-theme] td.blob-code-hunk,
+html[data-gh-warm-theme] td.blob-num-hunk,
+html[data-gh-warm-theme] .blob-expanded td.blob-code,
+html[data-gh-warm-theme] .blob-expanded td.blob-num {
+  background-color: var(--ghwt-diff-hunk-bg);
+  color: var(--ghwt-text-secondary);
+}
+
+html[data-gh-warm-theme] td.blob-num-hunk {
+  background-color: var(--ghwt-diff-hunk-num);
+}
+
+/* Prettylights Syntax Token Classes (Harmonized for Warm Paper) */
+html[data-gh-warm-theme] .pl-c {
+  color: var(--color-prettylights-syntax-comment);
+}
+
+html[data-gh-warm-theme] .pl-c1,
+html[data-gh-warm-theme] .pl-s .pl-v {
+  color: var(--color-prettylights-syntax-constant);
+}
+
+html[data-gh-warm-theme] .pl-e,
+html[data-gh-warm-theme] .pl-en {
+  color: var(--color-prettylights-syntax-entity);
+}
+
+html[data-gh-warm-theme] .pl-smi,
+html[data-gh-warm-theme] .pl-s .pl-s1 {
+  color: var(--color-prettylights-syntax-storage-modifier-import);
+}
+
+html[data-gh-warm-theme] .pl-ent {
+  color: var(--color-prettylights-syntax-entity-tag);
+}
+
+html[data-gh-warm-theme] .pl-k {
+  color: var(--color-prettylights-syntax-keyword);
+}
+
+html[data-gh-warm-theme] .pl-s,
+html[data-gh-warm-theme] .pl-pds,
+html[data-gh-warm-theme] .pl-s .pl-pse .pl-s1,
+html[data-gh-warm-theme] .pl-sr,
+html[data-gh-warm-theme] .pl-sr .pl-cce,
+html[data-gh-warm-theme] .pl-sr .pl-sre,
+html[data-gh-warm-theme] .pl-sr .pl-sra {
+  color: var(--color-prettylights-syntax-string);
+}
+
+html[data-gh-warm-theme] .pl-v,
+html[data-gh-warm-theme] .pl-smw {
+  color: var(--color-prettylights-syntax-variable);
+}
+
+html[data-gh-warm-theme] .pl-mh,
+html[data-gh-warm-theme] .pl-mh .pl-en,
+html[data-gh-warm-theme] .pl-ms {
+  color: var(--color-prettylights-syntax-markup-heading);
+  font-weight: 600;
+}
+
+html[data-gh-warm-theme] .pl-mi1 {
+  color: var(--ghwt-diff-add-fg);
+  background-color: var(--ghwt-diff-add-line);
+}
+
+html[data-gh-warm-theme] .pl-md {
+  color: var(--ghwt-diff-del-fg);
+  background-color: var(--ghwt-diff-del-line);
+}

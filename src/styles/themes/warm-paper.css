@@ -1,0 +1,92 @@
+/*
+ * Theme: Warm Paper
+ * Soft ivory & parchment surfaces, espresso text, and terracotta accents.
+ * Centralized palette — adjust colors here to tune the entire theme.
+ */
+
+:root[data-gh-warm-theme="warm-paper"] {
+  /* Core Palette */
+  --ghwt-bg-main: #f7f3eb;
+  --ghwt-bg-secondary: #f0eadf;
+  --ghwt-bg-card: #fbf8f2;
+  --ghwt-bg-elevated: #fdfbf7;
+  --ghwt-bg-inset: #ece4d6;
+  --ghwt-bg-hover: #eae2d4;
+  --ghwt-bg-active: #e2d8c7;
+
+  /* Text Hierarchy (WCAG AA >= 4.5:1 on main, card, secondary & inset) */
+  --ghwt-text-primary: #38332d;
+  --ghwt-text-secondary: #685f55;
+  --ghwt-text-muted-on-secondary: #5d544b;
+  --ghwt-text-disabled: #7d7367;
+  --ghwt-text-on-accent: #fbf8f2;
+
+  /* Borders */
+  --ghwt-border: #e4dbce;
+  --ghwt-border-muted: #ebe3d6;
+  --ghwt-border-strong: #b9ac9a;
+
+  /* Accents & Semantic Colors */
+  --ghwt-accent: #b66b45;
+  --ghwt-accent-hover: #9c5838;
+  --ghwt-accent-fg: #9c5838;
+  --ghwt-accent-fg-hover: #82472c;
+  --ghwt-accent-subtle: rgba(182, 107, 69, 0.14);
+  --ghwt-accent-muted: rgba(182, 107, 69, 0.24);
+
+  --ghwt-success: #66845d;
+  --ghwt-success-fg: #4a6642;
+  --ghwt-success-btn: #55724c;
+  --ghwt-success-btn-hover: #47603f;
+  --ghwt-success-subtle: rgba(102, 132, 93, 0.16);
+
+  --ghwt-warning: #b68a48;
+  --ghwt-warning-fg: #845d1e;
+  --ghwt-warning-subtle: rgba(182, 138, 72, 0.17);
+
+  --ghwt-danger: #b85d50;
+  --ghwt-danger-fg: #a0463a;
+  --ghwt-danger-subtle: rgba(184, 93, 80, 0.15);
+
+  --ghwt-done-fg: #75538f;
+  --ghwt-done-subtle: rgba(117, 83, 143, 0.14);
+
+  /* Code & Diff Viewer */
+  --ghwt-code-bg: #f1ebdd;
+  --ghwt-code-gutter-bg: #ebe3d3;
+  --ghwt-code-line-highlight: rgba(182, 138, 72, 0.2);
+  --ghwt-code-selection: rgba(182, 107, 69, 0.2);
+
+  --ghwt-diff-add-line: #e7efe0;
+  --ghwt-diff-add-num: #dae5d0;
+  --ghwt-diff-add-word: #cde0bd;
+  --ghwt-diff-add-fg: #2b4c27;
+
+  --ghwt-diff-del-line: #f5e3de;
+  --ghwt-diff-del-num: #edd4cd;
+  --ghwt-diff-del-word: #e8bfb5;
+  --ghwt-diff-del-fg: #6e2720;
+
+  --ghwt-diff-hunk-bg: #ece4d6;
+  --ghwt-diff-hunk-num: #e4dbc9;
+
+  /* Header & Controls */
+  --ghwt-header-bg: #f0eadf;
+  --ghwt-header-text: #38332d;
+  --ghwt-header-border: #e0d6c6;
+  --ghwt-legacy-header-bg: #3b342d;
+  --ghwt-legacy-header-text: #fbf8f2;
+
+  --ghwt-btn-bg: #f4efe4;
+  --ghwt-btn-hover: #eae2d3;
+  --ghwt-btn-active: #e0d6c4;
+  --ghwt-btn-border: #c4b7a5;
+
+  --ghwt-input-bg: #fbf8f2;
+  --ghwt-input-border: #938676;
+
+  /* Shadows */
+  --ghwt-shadow-sm: 0 1px 2px rgba(56, 51, 45, 0.06);
+  --ghwt-shadow-md: 0 4px 12px rgba(56, 51, 45, 0.09), 0 1px 3px rgba(56, 51, 45, 0.06);
+  --ghwt-shadow-lg: 0 10px 28px rgba(56, 51, 45, 0.14), 0 2px 8px rgba(56, 51, 45, 0.07);
+}

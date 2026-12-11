@@ -1,0 +1,154 @@
+/*
+ * GitHub Warm Theme — Navigation, Headers, Sidebars & Tabs
+ */
+
+/* Modern GitHub AppHeader */
+html[data-gh-warm-theme] .AppHeader,
+html[data-gh-warm-theme] .AppHeader-globalBar,
+html[data-gh-warm-theme] .AppHeader-localBar {
+  background-color: var(--ghwt-header-bg);
+  color: var(--ghwt-header-text);
+  border-color: var(--ghwt-header-border);
+}
+
+html[data-gh-warm-theme] .AppHeader-globalBar {
+  border-bottom: 1px solid var(--ghwt-header-border);
+}
+
+html[data-gh-warm-theme] .AppHeader-localBar {
+  background-color: var(--ghwt-bg-secondary);
+  border-bottom: 1px solid var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .AppHeader-logo,
+html[data-gh-warm-theme] .AppHeader-context-item,
+html[data-gh-warm-theme] .AppHeader-context-item-label,
+html[data-gh-warm-theme] .AppHeader-button {
+  color: var(--ghwt-header-text);
+}
+
+html[data-gh-warm-theme] .AppHeader-button {
+  border-color: var(--ghwt-border-strong);
+  background-color: transparent;
+}
+
+html[data-gh-warm-theme] .AppHeader-button:hover {
+  background-color: var(--ghwt-bg-hover);
+}
+
+html[data-gh-warm-theme] .AppHeader-search .AppHeader-searchButton,
+html[data-gh-warm-theme] .AppHeader-searchButton {
+  background-color: var(--ghwt-input-bg);
+  color: var(--ghwt-text-secondary);
+  border-color: var(--ghwt-input-border);
+}
+
+html[data-gh-warm-theme] .AppHeader-searchButton:hover {
+  background-color: var(--ghwt-bg-elevated);
+  border-color: var(--ghwt-border-strong);
+}
+
+html[data-gh-warm-theme] command-palette,
+html[data-gh-warm-theme] .command-palette-dialog {
+  background-color: var(--ghwt-bg-elevated);
+  color: var(--ghwt-text-primary);
+  border-color: var(--ghwt-border-strong);
+}
+
+/* Legacy / Gist / Logged-out Global Header */
+html[data-gh-warm-theme] .Header,
+html[data-gh-warm-theme] .HeaderMktg.header-logged-out {
+  background-color: var(--ghwt-legacy-header-bg);
+  color: var(--ghwt-legacy-header-text);
+  border-bottom: 1px solid #2b251f;
+}
+
+html[data-gh-warm-theme] .Header-link {
+  color: var(--ghwt-legacy-header-text);
+}
+
+html[data-gh-warm-theme] .Header-link:hover {
+  color: #e8d8c4;
+}
+
+/* Repository & Profile UnderlineNav Tabs */
+html[data-gh-warm-theme] .UnderlineNav-body,
+html[data-gh-warm-theme] nav.UnderlineNav {
+  border-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .UnderlineNav-item {
+  color: var(--ghwt-text-secondary);
+}
+
+html[data-gh-warm-theme] .UnderlineNav-item:hover {
+  color: var(--ghwt-text-primary);
+  background-color: var(--ghwt-bg-hover);
+}
+
+html[data-gh-warm-theme] .UnderlineNav-item.selected,
+html[data-gh-warm-theme] .UnderlineNav-item[aria-current="page"],
+html[data-gh-warm-theme] .UnderlineNav-item[aria-selected="true"] {
+  color: var(--ghwt-text-primary);
+  font-weight: 600;
+}
+
+html[data-gh-warm-theme] .UnderlineNav-item.selected::after,
+html[data-gh-warm-theme] .UnderlineNav-item[aria-current="page"]::after,
+html[data-gh-warm-theme] .UnderlineNav-item[aria-selected="true"]::after {
+  background-color: var(--ghwt-accent);
+}
+
+/* Pagehead & Sticky Repo Headers */
+html[data-gh-warm-theme] .pagehead,
+html[data-gh-warm-theme] .repohead,
+html[data-gh-warm-theme] .gh-header-sticky.is-stuck {
+  background-color: var(--ghwt-bg-secondary);
+  border-bottom-color: var(--ghwt-border);
+}
+
+/* Sidebars & Navigation Lists */
+html[data-gh-warm-theme] .dashboard-sidebar,
+html[data-gh-warm-theme] .feed-left-sidebar,
+html[data-gh-warm-theme] .SideNav,
+html[data-gh-warm-theme] .menu {
+  background-color: var(--ghwt-bg-main);
+  border-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .menu {
+  background-color: var(--ghwt-bg-card);
+}
+
+html[data-gh-warm-theme] .menu-heading {
+  background-color: var(--ghwt-bg-secondary);
+  color: var(--ghwt-text-secondary);
+  border-bottom-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .menu-item {
+  color: var(--ghwt-text-primary);
+  border-bottom-color: var(--ghwt-border-muted);
+}
+
+html[data-gh-warm-theme] .menu-item:hover {
+  background-color: var(--ghwt-bg-hover);
+}
+
+html[data-gh-warm-theme] .menu-item.selected,
+html[data-gh-warm-theme] .menu-item[aria-current="page"],
+html[data-gh-warm-theme] .ActionListItem--navActive {
+  background-color: var(--ghwt-bg-secondary);
+  color: var(--ghwt-text-primary);
+}
+
+html[data-gh-warm-theme] .menu-item.selected::before,
+html[data-gh-warm-theme] .ActionListItem--navActive::before {
+  background-color: var(--ghwt-accent);
+}
+
+/* Footer */
+html[data-gh-warm-theme] .footer {
+  color: var(--ghwt-text-secondary);
+  border-top-color: var(--ghwt-border);
+}

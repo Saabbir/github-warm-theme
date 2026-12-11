@@ -1,0 +1,124 @@
+/*
+ * GitHub Warm Theme — Forms, Inputs, Search & Buttons
+ */
+
+/* Text Inputs, Textareas & Selects */
+html[data-gh-warm-theme] .form-control,
+html[data-gh-warm-theme] .form-select,
+html[data-gh-warm-theme] .input-contrast,
+html[data-gh-warm-theme] .QueryBuilder-StyledInput,
+html[data-gh-warm-theme] .TextInput-wrapper {
+  background-color: var(--ghwt-input-bg);
+  color: var(--ghwt-text-primary);
+  border-color: var(--ghwt-input-border);
+}
+
+html[data-gh-warm-theme] .form-control::placeholder,
+html[data-gh-warm-theme] input::placeholder,
+html[data-gh-warm-theme] textarea::placeholder {
+  color: var(--ghwt-text-secondary);
+}
+
+html[data-gh-warm-theme] .form-control:focus,
+html[data-gh-warm-theme] .form-select:focus,
+html[data-gh-warm-theme] .input-contrast:focus,
+html[data-gh-warm-theme] .QueryBuilder-StyledInput:focus-within,
+html[data-gh-warm-theme] .TextInput-wrapper:focus-within {
+  background-color: var(--ghwt-bg-elevated);
+  border-color: var(--ghwt-accent);
+  box-shadow: 0 0 0 3px var(--ghwt-accent-subtle);
+}
+
+/* Comment Composer & Tabs */
+html[data-gh-warm-theme] .CommentBox-container,
+html[data-gh-warm-theme] .previewable-comment-form,
+html[data-gh-warm-theme] .tabnav {
+  border-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .tabnav-tab {
+  color: var(--ghwt-text-secondary);
+}
+
+html[data-gh-warm-theme] .tabnav-tab:hover {
+  color: var(--ghwt-text-primary);
+}
+
+html[data-gh-warm-theme] .tabnav-tab.selected,
+html[data-gh-warm-theme] .tabnav-tab[aria-selected="true"] {
+  background-color: var(--ghwt-bg-card);
+  color: var(--ghwt-text-primary);
+  border-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .tabnav-tab .Counter {
+  background-color: var(--ghwt-bg-inset);
+  color: var(--ghwt-text-primary);
+}
+
+/* Buttons (Classic Primer + Modern PRC Button) */
+html[data-gh-warm-theme] .btn,
+html[data-gh-warm-theme] .Button--secondary {
+  background-color: var(--ghwt-btn-bg);
+  color: var(--ghwt-text-primary);
+  border-color: var(--ghwt-btn-border);
+  box-shadow: var(--ghwt-shadow-sm);
+}
+
+html[data-gh-warm-theme] .btn:hover,
+html[data-gh-warm-theme] .Button--secondary:hover {
+  background-color: var(--ghwt-btn-hover);
+  border-color: var(--ghwt-border-strong);
+}
+
+html[data-gh-warm-theme] .btn:active,
+html[data-gh-warm-theme] .Button--secondary:active {
+  background-color: var(--ghwt-btn-active);
+}
+
+html[data-gh-warm-theme] .btn-primary,
+html[data-gh-warm-theme] .Button--primary {
+  background-color: var(--ghwt-success-btn);
+  color: var(--ghwt-text-on-accent);
+  border-color: rgba(56, 51, 45, 0.16);
+}
+
+html[data-gh-warm-theme] .btn-primary:hover,
+html[data-gh-warm-theme] .Button--primary:hover {
+  background-color: var(--ghwt-success-btn-hover);
+}
+
+html[data-gh-warm-theme] .btn-danger,
+html[data-gh-warm-theme] .Button--danger {
+  color: var(--ghwt-danger-fg);
+  background-color: var(--ghwt-btn-bg);
+  border-color: var(--ghwt-btn-border);
+}
+
+html[data-gh-warm-theme] .btn-danger:hover,
+html[data-gh-warm-theme] .Button--danger:hover {
+  background-color: var(--ghwt-danger-fg);
+  color: var(--ghwt-text-on-accent);
+  border-color: var(--ghwt-danger-fg);
+}
+
+html[data-gh-warm-theme] .btn-outline,
+html[data-gh-warm-theme] .Button--outline {
+  color: var(--ghwt-accent-fg);
+  border-color: var(--ghwt-btn-border);
+  background-color: var(--ghwt-bg-card);
+}
+
+html[data-gh-warm-theme] .btn-outline:hover,
+html[data-gh-warm-theme] .Button--outline:hover {
+  background-color: var(--ghwt-accent-hover);
+  color: var(--ghwt-text-on-accent);
+  border-color: var(--ghwt-accent-hover);
+}
+
+/* Focus rings */
+html[data-gh-warm-theme] .btn:focus-visible,
+html[data-gh-warm-theme] button:focus-visible,
+html[data-gh-warm-theme] a:focus-visible {
+  outline-color: var(--ghwt-accent);
+}

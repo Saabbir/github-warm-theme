@@ -1,0 +1,189 @@
+/*
+ * GitHub Warm Theme — Cards, Modals, Dropdowns, Tables, Badges & Tooltips
+ */
+
+/* Boxes & Cards */
+html[data-gh-warm-theme] .Box {
+  background-color: var(--ghwt-bg-card);
+  border-color: var(--ghwt-border);
+  color: var(--ghwt-text-primary);
+}
+
+html[data-gh-warm-theme] .Box-header {
+  background-color: var(--ghwt-bg-secondary);
+  border-bottom-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .Box-footer {
+  background-color: var(--ghwt-bg-secondary);
+  border-top-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .Box-row {
+  border-top-color: var(--ghwt-border-muted);
+}
+
+html[data-gh-warm-theme] .Box-row--focus-gray.navigation-focus,
+html[data-gh-warm-theme] .Box-row--hover-gray:hover {
+  background-color: var(--ghwt-bg-hover);
+}
+
+/* Dropdowns, SelectMenus, Overlays & Popovers */
+html[data-gh-warm-theme] .dropdown-menu,
+html[data-gh-warm-theme] .SelectMenu-modal,
+html[data-gh-warm-theme] .Overlay,
+html[data-gh-warm-theme] .Popover-message,
+html[data-gh-warm-theme] .suggester-container,
+html[data-gh-warm-theme] ul.suggester {
+  background-color: var(--ghwt-bg-elevated);
+  color: var(--ghwt-text-primary);
+  border-color: var(--ghwt-border-strong);
+  box-shadow: var(--ghwt-shadow-md);
+}
+
+html[data-gh-warm-theme] .dropdown-divider,
+html[data-gh-warm-theme] .SelectMenu-divider,
+html[data-gh-warm-theme] .SelectMenu-header,
+html[data-gh-warm-theme] .SelectMenu-filter,
+html[data-gh-warm-theme] .SelectMenu-footer {
+  border-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .SelectMenu-tabs {
+  border-bottom-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .SelectMenu-tab[aria-selected="true"] {
+  background-color: var(--ghwt-bg-card);
+  color: var(--ghwt-text-primary);
+  border-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .dropdown-item,
+html[data-gh-warm-theme] .SelectMenu-item {
+  color: var(--ghwt-text-primary);
+  background-color: transparent;
+}
+
+html[data-gh-warm-theme] .dropdown-item:hover,
+html[data-gh-warm-theme] .dropdown-item:focus,
+html[data-gh-warm-theme] .SelectMenu-item:hover,
+html[data-gh-warm-theme] .SelectMenu-item:focus {
+  background-color: var(--ghwt-accent-subtle);
+  color: var(--ghwt-text-primary);
+}
+
+/* Modals & Dialogs */
+html[data-gh-warm-theme] dialog,
+html[data-gh-warm-theme] .Overlay--motion-scaleFade,
+html[data-gh-warm-theme] .Box--overlay {
+  background-color: var(--ghwt-bg-elevated);
+  color: var(--ghwt-text-primary);
+  border-color: var(--ghwt-border-strong);
+  box-shadow: var(--ghwt-shadow-lg);
+}
+
+/* Tooltips */
+html[data-gh-warm-theme] .tooltipped::after,
+html[data-gh-warm-theme] tool-tip {
+  background-color: var(--ghwt-legacy-header-bg);
+  color: var(--ghwt-legacy-header-text);
+}
+
+/* Badges, Labels, State Pills & Counters */
+html[data-gh-warm-theme] .Counter {
+  background-color: var(--ghwt-bg-inset);
+  color: var(--ghwt-text-primary);
+}
+
+html[data-gh-warm-theme] .Label,
+html[data-gh-warm-theme] .label {
+  border-color: var(--ghwt-border-strong);
+  color: var(--ghwt-text-secondary);
+}
+
+html[data-gh-warm-theme] .Label--accent {
+  border-color: var(--ghwt-accent);
+  color: var(--ghwt-accent-fg);
+}
+
+html[data-gh-warm-theme] .Label--success {
+  border-color: var(--ghwt-success);
+  color: var(--ghwt-success-fg);
+}
+
+html[data-gh-warm-theme] .Label--attention {
+  border-color: var(--ghwt-warning);
+  color: var(--ghwt-warning-fg);
+}
+
+html[data-gh-warm-theme] .Label--danger {
+  border-color: var(--ghwt-danger);
+  color: var(--ghwt-danger-fg);
+}
+
+html[data-gh-warm-theme] .State--open {
+  background-color: var(--ghwt-success-btn);
+  color: var(--ghwt-text-on-accent);
+}
+
+html[data-gh-warm-theme] .State--closed {
+  background-color: var(--ghwt-danger-fg);
+  color: var(--ghwt-text-on-accent);
+}
+
+html[data-gh-warm-theme] .State--merged {
+  background-color: var(--ghwt-done-fg);
+  color: var(--ghwt-text-on-accent);
+}
+
+html[data-gh-warm-theme] .State--draft {
+  background-color: var(--ghwt-text-secondary);
+  color: var(--ghwt-text-on-accent);
+}
+
+/* Pagination */
+html[data-gh-warm-theme] .paginate-container .pagination a,
+html[data-gh-warm-theme] .paginate-container .pagination span {
+  background-color: var(--ghwt-bg-card);
+  color: var(--ghwt-text-primary);
+  border-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .paginate-container .pagination a:hover {
+  background-color: var(--ghwt-bg-hover);
+  border-color: var(--ghwt-border-strong);
+}
+
+html[data-gh-warm-theme] .paginate-container .pagination em.current {
+  background-color: var(--ghwt-accent-hover);
+  color: var(--ghwt-text-on-accent);
+  border-color: var(--ghwt-accent-hover);
+}
+
+/* Alerts / Flash Banners */
+html[data-gh-warm-theme] .flash {
+  background-color: var(--ghwt-accent-subtle);
+  color: var(--ghwt-text-primary);
+  border-color: rgba(182, 107, 69, 0.35);
+}
+
+html[data-gh-warm-theme] .flash-warn {
+  background-color: var(--ghwt-warning-subtle);
+  border-color: rgba(182, 138, 72, 0.4);
+}
+
+html[data-gh-warm-theme] .flash-error {
+  background-color: var(--ghwt-danger-subtle);
+  border-color: rgba(184, 93, 80, 0.4);
+}
+
+html[data-gh-warm-theme] .flash-success {
+  background-color: var(--ghwt-success-subtle);
+  border-color: rgba(102, 132, 93, 0.4);
+}
+
+/* Avatars */
+html[data-gh-warm-theme] .avatar {
+  box-shadow: 0 0 0 1px rgba(56, 51, 45, 0.14);
+}

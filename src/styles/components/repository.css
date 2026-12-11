@@ -1,0 +1,246 @@
+/*
+ * GitHub Warm Theme — Pages, Repositories, Issues, PRs, Profile, Search, Gists
+ */
+
+/* Links */
+html[data-gh-warm-theme] a.Link--primary,
+html[data-gh-warm-theme] .Link--primary {
+  color: var(--ghwt-text-primary);
+}
+
+html[data-gh-warm-theme] a.Link--primary:hover,
+html[data-gh-warm-theme] .Link--primary:hover {
+  color: var(--ghwt-accent-fg);
+}
+
+html[data-gh-warm-theme] a.Link--secondary,
+html[data-gh-warm-theme] .Link--secondary,
+html[data-gh-warm-theme] .color-fg-muted {
+  color: var(--ghwt-text-secondary);
+}
+
+/* Dashboard Feed & Pinned Items */
+html[data-gh-warm-theme] .feed-item-content,
+html[data-gh-warm-theme] .pinned-item-list-item,
+html[data-gh-warm-theme] .js-recent-activity-container,
+html[data-gh-warm-theme] .dashboard-rollup-item {
+  background-color: var(--ghwt-bg-card);
+  border-color: var(--ghwt-border);
+}
+
+/* Repository File Explorer (Classic + React Tree View) */
+html[data-gh-warm-theme] .js-check-all-container .Box-header,
+html[data-gh-warm-theme] .Details-content--shown,
+html[data-gh-warm-theme] .commit-tease {
+  background-color: var(--ghwt-bg-secondary);
+  border-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .react-directory-row,
+html[data-gh-warm-theme] .js-navigation-item {
+  background-color: var(--ghwt-bg-card);
+  border-color: var(--ghwt-border-muted);
+}
+
+html[data-gh-warm-theme] .react-directory-row:hover,
+html[data-gh-warm-theme] .js-navigation-item:hover,
+html[data-gh-warm-theme] .js-navigation-item.navigation-focus {
+  background-color: var(--ghwt-bg-hover);
+}
+
+html[data-gh-warm-theme] .icon-directory,
+html[data-gh-warm-theme] .octicon-file-directory-fill {
+  color: var(--ghwt-accent);
+}
+
+/* Markdown & README Rendering */
+html[data-gh-warm-theme] .markdown-body {
+  color: var(--ghwt-text-primary);
+  background-color: transparent;
+}
+
+html[data-gh-warm-theme] .markdown-body h1,
+html[data-gh-warm-theme] .markdown-body h2 {
+  border-bottom-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .markdown-body hr {
+  background-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .markdown-body blockquote {
+  color: var(--ghwt-text-secondary);
+  border-left-color: var(--ghwt-border-strong);
+}
+
+html[data-gh-warm-theme] .markdown-body table th {
+  background-color: var(--ghwt-bg-secondary);
+  border-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .markdown-body table tr {
+  background-color: var(--ghwt-bg-card);
+  border-top-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .markdown-body table tr:nth-child(2n) {
+  background-color: var(--ghwt-bg-main);
+}
+
+html[data-gh-warm-theme] .markdown-body table td,
+html[data-gh-warm-theme] .markdown-body table th {
+  border-color: var(--ghwt-border);
+}
+
+/* Issues, Pull Requests & Discussions */
+html[data-gh-warm-theme] .js-issue-row {
+  background-color: var(--ghwt-bg-card);
+  border-color: var(--ghwt-border-muted);
+}
+
+html[data-gh-warm-theme] .js-issue-row:hover {
+  background-color: var(--ghwt-bg-hover);
+}
+
+html[data-gh-warm-theme] .timeline-comment,
+html[data-gh-warm-theme] .review-comment,
+html[data-gh-warm-theme] .discussion-timeline-actions,
+html[data-gh-warm-theme] .merge-status-list,
+html[data-gh-warm-theme] .branch-action-body {
+  background-color: var(--ghwt-bg-card);
+  border-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .timeline-comment-header {
+  background-color: var(--ghwt-bg-secondary);
+  border-bottom-color: var(--ghwt-border);
+  color: var(--ghwt-text-secondary);
+}
+
+html[data-gh-warm-theme] .timeline-comment-header .author,
+html[data-gh-warm-theme] .timeline-comment-header strong {
+  color: var(--ghwt-text-primary);
+}
+
+html[data-gh-warm-theme] .timeline-comment-header a:not(.author),
+html[data-gh-warm-theme] .timeline-comment-header relative-time {
+  color: var(--ghwt-text-secondary);
+}
+
+/* PR & Issue Sidebar + Branch Refs */
+html[data-gh-warm-theme] .discussion-sidebar-item {
+  border-top-color: var(--ghwt-border);
+  color: var(--ghwt-text-secondary);
+}
+
+html[data-gh-warm-theme] .discussion-sidebar-heading,
+html[data-gh-warm-theme] .discussion-sidebar-item .assignee,
+html[data-gh-warm-theme] .discussion-sidebar-item .Link--primary {
+  color: var(--ghwt-text-primary);
+}
+
+html[data-gh-warm-theme] .commit-ref {
+  background-color: var(--ghwt-bg-inset);
+  color: var(--ghwt-text-primary);
+}
+
+html[data-gh-warm-theme] .commit-ref .user {
+  color: var(--ghwt-text-secondary);
+}
+
+html[data-gh-warm-theme] .timeline-comment--caret::before,
+html[data-gh-warm-theme] .timeline-comment--caret::after {
+  border-right-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .TimelineItem::before {
+  background-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .TimelineItem-badge {
+  background-color: var(--ghwt-bg-secondary);
+  color: var(--ghwt-text-secondary);
+  border: 2px solid var(--ghwt-bg-main);
+}
+
+html[data-gh-warm-theme] .merge-status-item {
+  background-color: var(--ghwt-bg-card);
+  border-bottom-color: var(--ghwt-border-muted);
+}
+
+html[data-gh-warm-theme] .merge-status-item:hover {
+  background-color: var(--ghwt-bg-hover);
+}
+
+/* Commits & Branches */
+html[data-gh-warm-theme] .TimelineItem--condensed .commit-group-title,
+html[data-gh-warm-theme] .commits-list-item,
+html[data-gh-warm-theme] .branch-group-heading {
+  background-color: var(--ghwt-bg-secondary);
+  border-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .commit-desc pre {
+  color: var(--ghwt-text-secondary);
+}
+
+/* Profile & Contribution Graph */
+html[data-gh-warm-theme] .ContributionCalendar-day[data-level="0"] {
+  fill: var(--ghwt-bg-inset);
+  background-color: var(--ghwt-bg-inset);
+}
+
+html[data-gh-warm-theme] .ContributionCalendar-day[data-level="1"] {
+  fill: #d4dfc9;
+  background-color: #d4dfc9;
+}
+
+html[data-gh-warm-theme] .ContributionCalendar-day[data-level="2"] {
+  fill: #a4bc93;
+  background-color: #a4bc93;
+}
+
+html[data-gh-warm-theme] .ContributionCalendar-day[data-level="3"] {
+  fill: #759568;
+  background-color: #759568;
+}
+
+html[data-gh-warm-theme] .ContributionCalendar-day[data-level="4"] {
+  fill: #4f6d46;
+  background-color: #4f6d46;
+}
+
+/* Notifications */
+html[data-gh-warm-theme] .notifications-list .notifications-list-item,
+html[data-gh-warm-theme] .notification-list-item {
+  background-color: var(--ghwt-bg-card);
+  border-color: var(--ghwt-border-muted);
+}
+
+html[data-gh-warm-theme] .notifications-list .notifications-list-item.notification-unread {
+  background-color: var(--ghwt-bg-elevated);
+  border-left: 3px solid var(--ghwt-accent);
+}
+
+/* Search Results & Gists */
+html[data-gh-warm-theme] .code-list-item,
+html[data-gh-warm-theme] .gist-snippet,
+html[data-gh-warm-theme] .gisthead {
+  background-color: var(--ghwt-bg-card);
+  border-color: var(--ghwt-border);
+}
+
+html[data-gh-warm-theme] .gisthead {
+  background-color: var(--ghwt-bg-secondary);
+}
+
+/* Legacy utility overrides where GitHub uses literal white/gray classes */
+html[data-gh-warm-theme] .bg-white,
+html[data-gh-warm-theme] .color-bg-default {
+  background-color: var(--ghwt-bg-card);
+}
+
+html[data-gh-warm-theme] .bg-gray-light,
+html[data-gh-warm-theme] .color-bg-subtle {
+  background-color: var(--ghwt-bg-secondary);
+}

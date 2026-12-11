@@ -1,0 +1,25 @@
+{
+  "name": "github-warm-theme",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A warm, paper-inspired colour theme extension for GitHub.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite build && vite build --config vite.content.config.ts",
+    "build": "tsc --noEmit && vite build && vite build --config vite.content.config.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "node scripts/verify-e2e.mjs",
+    "icons": "python3 scripts/generate-icons.py",
+    "store:assets": "python3 scripts/generate-promo.py && node scripts/generate-store-screenshots.mjs",
+    "package": "npm run build && node scripts/package-extension.mjs"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.0.290",
+    "@types/node": "^26.6.12",
+    "playwright": "^1.66.0",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.0",
+    "vitest": "^2.1.8"
+  }
+}
