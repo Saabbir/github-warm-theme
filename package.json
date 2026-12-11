@@ -1,6 +1,6 @@
 {
   "name": "github-warm-theme",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "description": "A warm, paper-inspired colour theme extension for GitHub.",
   "type": "module",

@@ -1,6 +1,6 @@
 # Chrome Web Store Listing — GitHub Warm Theme
 
-> Last Updated: 2026-12-11
+> Last Updated: 2026-12-12
 
 ## Store Listing
 
@@ -36,7 +36,7 @@ PERMISSIONS
 SUPPORT
 Questions or bug reports: open an issue at https://github.com/Saabbir/github-warm-theme/issues or contact thesaabbir@gmail.com.
 
-Version 1.0.0 — Initial public release featuring the Warm Paper theme, instant popup toggle, SPA navigation support, and dark-mode contrast isolation.
+Version 1.0.1 — Updated extension icon and promo assets for the Warm Paper theme.
 
 **Category**
 Developer Tools
@@ -112,4 +112,5 @@ English
 
 | Version | Date | Changes | Status |
 |---|---|---|---|
-| 1.0.0 | 2026-12-11 | Initial release featuring the Warm Paper theme, instant popup toggle, SPA navigation support, and high-contrast dark-mode isolation. | Ready for Upload |
+| 1.0.1 | 2026-12-12 | Updated toolbar/store icons to warm parchment GitHub mark and regenerated promo assets. | Ready for Upload |
+| 1.0.0 | 2026-12-11 | Initial release featuring the Warm Paper theme, instant popup toggle, SPA navigation support, and high-contrast dark-mode isolation. | Superseded |
