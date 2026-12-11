@@ -10,7 +10,7 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:e2e": "node scripts/verify-e2e.mjs",
-    "icons": "python3 scripts/generate-icons.py",
+    "icons": "node scripts/generate-icons.mjs",
     "store:assets": "python3 scripts/generate-promo.py && node scripts/generate-store-screenshots.mjs",
     "package": "npm run build && node scripts/package-extension.mjs"
   },

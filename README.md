@@ -59,8 +59,11 @@ github-warm-theme/
 │   │   └── icon-128.png
 │   └── manifest.json
 ├── scripts/
-│   ├── generate-icons.py
-│   └── package-extension.mjs
+│   ├── generate-icons.mjs
+│   ├── generate-promo.py
+│   ├── generate-store-screenshots.mjs
+│   ├── package-extension.mjs
+│   └── verify-e2e.mjs
 ├── src/
 │   ├── background/
 │   │   └── service-worker.ts
