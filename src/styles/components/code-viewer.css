@@ -88,7 +88,7 @@ html[data-gh-warm-theme] .comment-body code,
 html[data-gh-warm-theme] code.inline-code {
   background-color: var(--ghwt-code-bg);
   color: var(--ghwt-text-primary);
-  border: 1px solid rgba(56, 51, 45, 0.08);
+  border: 1px solid var(--ghwt-border-muted);
 }
 
 html[data-gh-warm-theme] .markdown-body pre,
@@ -120,7 +120,7 @@ html[data-gh-warm-theme] td.blob-code-addition {
 html[data-gh-warm-theme] td.blob-num-addition {
   background-color: var(--ghwt-diff-add-num);
   color: var(--ghwt-diff-add-fg);
-  border-right-color: rgba(74, 102, 66, 0.25);
+  border-right-color: var(--ghwt-diff-add-border);
 }
 
 html[data-gh-warm-theme] td.blob-code-addition .x {
@@ -135,7 +135,7 @@ html[data-gh-warm-theme] td.blob-code-deletion {
 html[data-gh-warm-theme] td.blob-num-deletion {
   background-color: var(--ghwt-diff-del-num);
   color: var(--ghwt-diff-del-fg);
-  border-right-color: rgba(160, 70, 58, 0.25);
+  border-right-color: var(--ghwt-diff-del-border);
 }
 
 html[data-gh-warm-theme] td.blob-code-deletion .x {

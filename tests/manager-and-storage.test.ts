@@ -48,7 +48,17 @@ describe('ThemeManager & storage persistence', () => {
       [DOM_ATTRIBUTES.PAGE_TYPE]: 'code',
     });
 
-    manager.apply({ enabled: false, selectedTheme: 'warm-paper' });
+    manager.apply({ enabled: true, selectedTheme: 'warm-dark' });
+    expect(mockRoot.snapshot()).toEqual({
+      'data-color-mode': 'dark',
+      'data-dark-theme': 'dark',
+      'data-light-theme': 'light',
+      [DOM_ATTRIBUTES.THEME]: 'warm-dark',
+      [DOM_ATTRIBUTES.COLOR_SCHEME]: 'dark',
+      [DOM_ATTRIBUTES.PAGE_TYPE]: 'code',
+    });
+
+    manager.apply({ enabled: false, selectedTheme: 'warm-dark' });
     expect(mockRoot.snapshot()).toEqual({
       'data-color-mode': 'dark',
       'data-dark-theme': 'dark',

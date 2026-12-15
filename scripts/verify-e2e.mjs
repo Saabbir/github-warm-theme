@@ -126,8 +126,13 @@ async function run() {
     assert.equal(popupChecks.iconLoaded, true, 'Popup icon should load');
     assert.equal(popupChecks.checked, true, 'Toggle should default to ON');
     assert.equal(popupChecks.status, 'Warm Paper active');
-    assert.equal(popupChecks.version, 'v1.0.0');
+    assert.equal(popupChecks.version, 'v1.1.0');
     assert.equal(popupChecks.swatches, 6);
+    assert.equal(
+      popupChecks.options.every((o) => !o.disabled),
+      true,
+      'All 4 theme options should be enabled',
+    );
     await saveShot(popupPage, '01-popup-on');
     log('Popup verified', JSON.stringify(popupChecks));
 
@@ -374,7 +379,70 @@ async function run() {
     await saveShot(ghAfterRestartOff, '13-pr-dark-resilience');
     log('Dark-mode resilience & contrast verified', JSON.stringify(darkResilience));
 
-    // Restart once more to verify ON state persists too
+    // 7c. Test live theme switching across Sepia, Sandstone, and Warm Dark via popup
+    log('7c. Test live switching between Sepia, Sandstone, and Warm Dark');
+    const presetChecks = [
+      {
+        label: 'Sepia',
+        id: 'sepia',
+        scheme: 'light',
+        bodyBg: 'rgb(242, 232, 213)',
+        bodyFg: 'rgb(58, 46, 35)',
+        shot: '14-pr-sepia',
+      },
+      {
+        label: 'Sandstone',
+        id: 'sandstone',
+        scheme: 'light',
+        bodyBg: 'rgb(239, 235, 228)',
+        bodyFg: 'rgb(51, 48, 43)',
+        shot: '15-pr-sandstone',
+      },
+      {
+        label: 'Warm Dark',
+        id: 'warm-dark',
+        scheme: 'dark',
+        bodyBg: 'rgb(31, 27, 24)',
+        bodyFg: 'rgb(237, 228, 216)',
+        shot: '16-pr-warm-dark',
+      },
+    ];
+
+    for (const preset of presetChecks) {
+      await popupAfterRestart.bringToFront();
+      await popupAfterRestart.locator('button.theme-option', { hasText: preset.label }).click();
+      await popupAfterRestart.waitForFunction(
+        (expected) => document.getElementById('status-text')?.textContent === expected,
+        `${preset.label} active`,
+      );
+      await ghAfterRestartOff.waitForFunction(
+        (id) => document.documentElement.getAttribute('data-gh-warm-theme') === id,
+        preset.id,
+        { timeout: 5000 },
+      );
+      const metrics = await readThemeMetrics(ghAfterRestartOff);
+      assert.equal(metrics.themeAttr, preset.id);
+      assert.equal(metrics.schemeAttr, preset.scheme);
+      assert.equal(metrics.bodyBg, preset.bodyBg);
+      assert.equal(metrics.bodyFg, preset.bodyFg);
+      await saveShot(ghAfterRestartOff, preset.shot);
+      log(`Preset ${preset.label} verified`, JSON.stringify(metrics));
+    }
+
+    // Also verify Warm Dark code viewer rendering & contrast
+    await ghAfterRestartOff.goto('https://github.com/octocat/Spoon-Knife/blob/main/index.html', {
+      waitUntil: 'domcontentloaded',
+      timeout: 30000,
+    });
+    await ghAfterRestartOff.waitForSelector('html[data-gh-warm-theme="warm-dark"]', {
+      timeout: 10000,
+    });
+    await ghAfterRestartOff.waitForTimeout(500);
+    const warmDarkCode = await readThemeMetrics(ghAfterRestartOff);
+    assert.equal(warmDarkCode.codeBg, 'rgb(36, 31, 27)');
+    await saveShot(ghAfterRestartOff, '17-code-warm-dark');
+
+    // Restart once more to verify Warm Dark preset & ON state persist across restarts
     await context.close();
     context = null;
     session = await launchExtensionContext(userDataDir);
@@ -384,11 +452,21 @@ async function run() {
       waitUntil: 'domcontentloaded',
       timeout: 30000,
     });
-    await ghAfterRestartOn.waitForSelector('html[data-gh-warm-theme="warm-paper"]', {
+    await ghAfterRestartOn.waitForSelector('html[data-gh-warm-theme="warm-dark"]', {
       timeout: 10000,
     });
     const persistedOn = await readThemeMetrics(ghAfterRestartOn);
-    assert.equal(persistedOn.bodyBg, 'rgb(247, 243, 235)');
+    assert.equal(persistedOn.bodyBg, 'rgb(31, 27, 24)');
+
+    // Reset back to Warm Paper default check
+    const finalPopup = await context.newPage();
+    await finalPopup.goto(`chrome-extension://${session.extensionId}/popup/popup.html`, {
+      waitUntil: 'domcontentloaded',
+    });
+    await finalPopup.locator('button.theme-option', { hasText: 'Warm Paper' }).click();
+    await ghAfterRestartOn.waitForSelector('html[data-gh-warm-theme="warm-paper"]', {
+      timeout: 5000,
+    });
 
     assert.equal(extErrors.length, 0, `Unexpected SW errors: ${extErrors.join('; ')}`);
     log('ALL PLAYWRIGHT E2E CHECKS PASSED');

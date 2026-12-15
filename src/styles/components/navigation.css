@@ -60,7 +60,7 @@ html[data-gh-warm-theme] .Header,
 html[data-gh-warm-theme] .HeaderMktg.header-logged-out {
   background-color: var(--ghwt-legacy-header-bg);
   color: var(--ghwt-legacy-header-text);
-  border-bottom: 1px solid #2b251f;
+  border-bottom: 1px solid var(--ghwt-legacy-header-border);
 }
 
 html[data-gh-warm-theme] .Header-link {
@@ -68,7 +68,7 @@ html[data-gh-warm-theme] .Header-link {
 }
 
 html[data-gh-warm-theme] .Header-link:hover {
-  color: #e8d8c4;
+  color: var(--ghwt-legacy-header-hover);
 }
 
 /* Repository & Profile UnderlineNav Tabs */

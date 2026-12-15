@@ -149,6 +149,10 @@ function renderState(
   els.miniGithub.style.setProperty('--mini-code-bg', theme.palette.codeBg);
   els.miniGithub.style.setProperty('--mini-text', theme.palette.primaryText);
   els.miniGithub.style.setProperty('--mini-accent', theme.palette.accent);
+  els.miniGithub.style.setProperty(
+    '--mini-border',
+    theme.colorScheme === 'dark' ? 'rgba(237, 228, 216, 0.16)' : 'rgba(56, 51, 45, 0.14)',
+  );
 
   renderSwatches(els.swatchRow, theme);
   renderThemeSelector(els.themeGrid, settings.selectedTheme, onSelectTheme);

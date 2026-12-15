@@ -68,10 +68,14 @@ describe('MV3 build integrity', () => {
     expect(popupHtml).not.toMatch(/<script(?![^>]*\bsrc=)[^>]*>/i);
     expect(popupHtml).not.toMatch(/\son[a-z]+=/i);
 
-    // Theme CSS should avoid !important and scope rules cleanly under data-gh-warm-theme.
+    // Theme CSS should avoid !important and include all 4 theme presets.
     const themeCss = readFileSync(resolve(distDir, 'styles/theme.css'), 'utf8');
     expect(themeCss).not.toContain('!important');
     expect(themeCss).toContain('data-gh-warm-theme');
+    expect(themeCss).toContain('data-gh-warm-theme="warm-paper"');
+    expect(themeCss).toContain('data-gh-warm-theme="sepia"');
+    expect(themeCss).toContain('data-gh-warm-theme="sandstone"');
+    expect(themeCss).toContain('data-gh-warm-theme="warm-dark"');
 
     // CWS compliance: manifest description <= 132 chars, no dev/source-map files in dist.
     const fullManifest = JSON.parse(readFileSync(manifestPath, 'utf8')) as {

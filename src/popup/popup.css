@@ -206,7 +206,7 @@ body {
 /* Mini GitHub Surface Preview */
 .mini-github {
   border-radius: var(--popup-radius-md);
-  border: 1px solid var(--popup-border);
+  border: 1px solid var(--mini-border, var(--popup-border));
   overflow: hidden;
   background-color: var(--mini-main-bg, #f7f3eb);
   margin-bottom: 10px;
@@ -218,7 +218,7 @@ body {
   gap: 6px;
   padding: 7px 10px;
   background-color: var(--mini-secondary-bg, #f0eadf);
-  border-bottom: 1px solid var(--popup-border);
+  border-bottom: 1px solid var(--mini-border, var(--popup-border));
 }
 
 .mini-dot {
@@ -253,7 +253,7 @@ body {
   padding: 8px;
   border-radius: var(--popup-radius-sm);
   background-color: var(--mini-card-bg, #fbf8f2);
-  border: 1px solid var(--popup-border);
+  border: 1px solid var(--mini-border, var(--popup-border));
 }
 
 .mini-line-title {

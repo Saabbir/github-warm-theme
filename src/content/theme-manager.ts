@@ -31,10 +31,12 @@ export class ThemeManager {
         this.setAttributeIfChanged(root, DOM_ATTRIBUTES.THEME, theme.id);
         this.setAttributeIfChanged(root, DOM_ATTRIBUTES.COLOR_SCHEME, theme.colorScheme);
         // Align GitHub's native color mode with the active warm theme's scheme
-        // so dark-mode-only utility variables never bleed onto light warm surfaces.
+        // so mismatched light/dark utility variables never bleed onto warm surfaces.
         this.setAttributeIfChanged(root, 'data-color-mode', theme.colorScheme);
         if (theme.colorScheme === 'light') {
           this.setAttributeIfChanged(root, 'data-light-theme', 'light');
+        } else {
+          this.setAttributeIfChanged(root, 'data-dark-theme', 'dark');
         }
         this.syncPageType(root);
       } else {

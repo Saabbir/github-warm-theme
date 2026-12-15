@@ -191,23 +191,23 @@ html[data-gh-warm-theme] .ContributionCalendar-day[data-level="0"] {
 }
 
 html[data-gh-warm-theme] .ContributionCalendar-day[data-level="1"] {
-  fill: #d4dfc9;
-  background-color: #d4dfc9;
+  fill: var(--ghwt-contrib-1);
+  background-color: var(--ghwt-contrib-1);
 }
 
 html[data-gh-warm-theme] .ContributionCalendar-day[data-level="2"] {
-  fill: #a4bc93;
-  background-color: #a4bc93;
+  fill: var(--ghwt-contrib-2);
+  background-color: var(--ghwt-contrib-2);
 }
 
 html[data-gh-warm-theme] .ContributionCalendar-day[data-level="3"] {
-  fill: #759568;
-  background-color: #759568;
+  fill: var(--ghwt-contrib-3);
+  background-color: var(--ghwt-contrib-3);
 }
 
 html[data-gh-warm-theme] .ContributionCalendar-day[data-level="4"] {
-  fill: #4f6d46;
-  background-color: #4f6d46;
+  fill: var(--ghwt-contrib-4);
+  background-color: var(--ghwt-contrib-4);
 }
 
 /* Notifications */

@@ -1,7 +1,6 @@
 /*
  * Theme: Warm Paper
  * Soft ivory & parchment surfaces, espresso text, and terracotta accents.
- * Centralized palette — adjust colors here to tune the entire theme.
  */
 
 :root[data-gh-warm-theme="warm-paper"] {
@@ -13,8 +12,14 @@
   --ghwt-bg-inset: #ece4d6;
   --ghwt-bg-hover: #eae2d4;
   --ghwt-bg-active: #e2d8c7;
+  --ghwt-bg-emphasis: #443c34;
+  --ghwt-neutral-muted: rgba(104, 95, 85, 0.14);
+  --ghwt-neutral-subtle: rgba(104, 95, 85, 0.08);
+  --ghwt-neutral-hover: rgba(104, 95, 85, 0.12);
+  --ghwt-neutral-active: rgba(104, 95, 85, 0.18);
+  --ghwt-backdrop: rgba(56, 51, 45, 0.36);
 
-  /* Text Hierarchy (WCAG AA >= 4.5:1 on main, card, secondary & inset) */
+  /* Text Hierarchy */
   --ghwt-text-primary: #38332d;
   --ghwt-text-secondary: #685f55;
   --ghwt-text-muted-on-secondary: #5d544b;
@@ -25,6 +30,8 @@
   --ghwt-border: #e4dbce;
   --ghwt-border-muted: #ebe3d6;
   --ghwt-border-strong: #b9ac9a;
+  --ghwt-border-translucent: rgba(56, 51, 45, 0.16);
+  --ghwt-border-neutral-muted: rgba(104, 95, 85, 0.24);
 
   /* Accents & Semantic Colors */
   --ghwt-accent: #b66b45;
@@ -33,23 +40,34 @@
   --ghwt-accent-fg-hover: #82472c;
   --ghwt-accent-subtle: rgba(182, 107, 69, 0.14);
   --ghwt-accent-muted: rgba(182, 107, 69, 0.24);
+  --ghwt-accent-border: rgba(182, 107, 69, 0.42);
 
   --ghwt-success: #66845d;
   --ghwt-success-fg: #4a6642;
   --ghwt-success-btn: #55724c;
   --ghwt-success-btn-hover: #47603f;
+  --ghwt-success-btn-active: #3e5537;
+  --ghwt-success-btn-disabled: #9db097;
   --ghwt-success-subtle: rgba(102, 132, 93, 0.16);
+  --ghwt-success-border: rgba(102, 132, 93, 0.42);
 
   --ghwt-warning: #b68a48;
   --ghwt-warning-fg: #845d1e;
   --ghwt-warning-subtle: rgba(182, 138, 72, 0.17);
+  --ghwt-warning-border: rgba(182, 138, 72, 0.45);
 
   --ghwt-danger: #b85d50;
   --ghwt-danger-fg: #a0463a;
+  --ghwt-danger-btn: #a0463a;
+  --ghwt-danger-btn-active: #89392f;
   --ghwt-danger-subtle: rgba(184, 93, 80, 0.15);
+  --ghwt-danger-border: rgba(184, 93, 80, 0.42);
 
   --ghwt-done-fg: #75538f;
+  --ghwt-done-btn: #75538f;
   --ghwt-done-subtle: rgba(117, 83, 143, 0.14);
+  --ghwt-done-border: rgba(117, 83, 143, 0.35);
+  --ghwt-draft-btn: #685f55;
 
   /* Code & Diff Viewer */
   --ghwt-code-bg: #f1ebdd;
@@ -61,14 +79,33 @@
   --ghwt-diff-add-num: #dae5d0;
   --ghwt-diff-add-word: #cde0bd;
   --ghwt-diff-add-fg: #2b4c27;
+  --ghwt-diff-add-border: rgba(74, 102, 66, 0.25);
 
   --ghwt-diff-del-line: #f5e3de;
   --ghwt-diff-del-num: #edd4cd;
   --ghwt-diff-del-word: #e8bfb5;
   --ghwt-diff-del-fg: #6e2720;
+  --ghwt-diff-del-border: rgba(160, 70, 58, 0.25);
 
   --ghwt-diff-hunk-bg: #ece4d6;
   --ghwt-diff-hunk-num: #e4dbc9;
+
+  /* Syntax Highlighting */
+  --ghwt-syntax-comment: #6f665b;
+  --ghwt-syntax-constant: #24578a;
+  --ghwt-syntax-entity: #67438e;
+  --ghwt-syntax-storage: #38332d;
+  --ghwt-syntax-tag: #3b6639;
+  --ghwt-syntax-keyword: #a33e33;
+  --ghwt-syntax-string: #2c4a6b;
+  --ghwt-syntax-variable: #954720;
+  --ghwt-syntax-markup-list: #734c18;
+
+  /* Contribution Calendar */
+  --ghwt-contrib-1: #d4dfc9;
+  --ghwt-contrib-2: #a4bc93;
+  --ghwt-contrib-3: #759568;
+  --ghwt-contrib-4: #4f6d46;
 
   /* Header & Controls */
   --ghwt-header-bg: #f0eadf;
@@ -76,11 +113,17 @@
   --ghwt-header-border: #e0d6c6;
   --ghwt-legacy-header-bg: #3b342d;
   --ghwt-legacy-header-text: #fbf8f2;
+  --ghwt-legacy-header-hover: #e8d8c4;
+  --ghwt-legacy-header-border: #2b251f;
+  --ghwt-legacy-header-divider: #554c43;
+  --ghwt-legacy-search-bg: #2f2923;
 
   --ghwt-btn-bg: #f4efe4;
   --ghwt-btn-hover: #eae2d3;
   --ghwt-btn-active: #e0d6c4;
   --ghwt-btn-border: #c4b7a5;
+  --ghwt-counter-bg: rgba(56, 51, 45, 0.1);
+  --ghwt-counter-primary-bg: rgba(56, 51, 45, 0.22);
 
   --ghwt-input-bg: #fbf8f2;
   --ghwt-input-border: #938676;

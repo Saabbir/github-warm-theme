@@ -1,0 +1,135 @@
+/*
+ * Theme: Sandstone
+ * Muted earthy neutrals with calm mineral accents.
+ */
+
+:root[data-gh-warm-theme="sandstone"] {
+  /* Core Palette */
+  --ghwt-bg-main: #efebe4;
+  --ghwt-bg-secondary: #e4dfd5;
+  --ghwt-bg-card: #f7f4ee;
+  --ghwt-bg-elevated: #fbf9f5;
+  --ghwt-bg-inset: #dcd5c9;
+  --ghwt-bg-hover: #ded8cd;
+  --ghwt-bg-active: #d3ccbf;
+  --ghwt-bg-emphasis: #3f3b35;
+  --ghwt-neutral-muted: rgba(94, 88, 79, 0.14);
+  --ghwt-neutral-subtle: rgba(94, 88, 79, 0.08);
+  --ghwt-neutral-hover: rgba(94, 88, 79, 0.12);
+  --ghwt-neutral-active: rgba(94, 88, 79, 0.18);
+  --ghwt-backdrop: rgba(51, 48, 43, 0.36);
+
+  /* Text Hierarchy */
+  --ghwt-text-primary: #33302b;
+  --ghwt-text-secondary: #5e584f;
+  --ghwt-text-muted-on-secondary: #524d44;
+  --ghwt-text-disabled: #746d63;
+  --ghwt-text-on-accent: #f9f7f2;
+
+  /* Borders */
+  --ghwt-border: #d7d0c4;
+  --ghwt-border-muted: #e1dbd0;
+  --ghwt-border-strong: #aca394;
+  --ghwt-border-translucent: rgba(51, 48, 43, 0.16);
+  --ghwt-border-neutral-muted: rgba(94, 88, 79, 0.24);
+
+  /* Accents & Semantic Colors */
+  --ghwt-accent: #9c6b4e;
+  --ghwt-accent-hover: #84553b;
+  --ghwt-accent-fg: #84553b;
+  --ghwt-accent-fg-hover: #6d452f;
+  --ghwt-accent-subtle: rgba(156, 107, 78, 0.15);
+  --ghwt-accent-muted: rgba(156, 107, 78, 0.24);
+  --ghwt-accent-border: rgba(156, 107, 78, 0.42);
+
+  --ghwt-success: #5d7858;
+  --ghwt-success-fg: #476043;
+  --ghwt-success-btn: #506b4b;
+  --ghwt-success-btn-hover: #435a3e;
+  --ghwt-success-btn-active: #394e35;
+  --ghwt-success-btn-disabled: #95a491;
+  --ghwt-success-subtle: rgba(93, 120, 88, 0.16);
+  --ghwt-success-border: rgba(93, 120, 88, 0.42);
+
+  --ghwt-warning: #a47e42;
+  --ghwt-warning-fg: #7b5924;
+  --ghwt-warning-subtle: rgba(164, 126, 66, 0.17);
+  --ghwt-warning-border: rgba(164, 126, 66, 0.45);
+
+  --ghwt-danger: #ab584e;
+  --ghwt-danger-fg: #98453b;
+  --ghwt-danger-btn: #98453b;
+  --ghwt-danger-btn-active: #7f382f;
+  --ghwt-danger-subtle: rgba(171, 88, 78, 0.15);
+  --ghwt-danger-border: rgba(171, 88, 78, 0.42);
+
+  --ghwt-done-fg: #68507a;
+  --ghwt-done-btn: #68507a;
+  --ghwt-done-subtle: rgba(104, 80, 122, 0.14);
+  --ghwt-done-border: rgba(104, 80, 122, 0.35);
+  --ghwt-draft-btn: #5e584f;
+
+  /* Code & Diff Viewer */
+  --ghwt-code-bg: #e8e2d7;
+  --ghwt-code-gutter-bg: #dfd8cb;
+  --ghwt-code-line-highlight: rgba(164, 126, 66, 0.2);
+  --ghwt-code-selection: rgba(156, 107, 78, 0.2);
+
+  --ghwt-diff-add-line: #dfe6da;
+  --ghwt-diff-add-num: #d2dccb;
+  --ghwt-diff-add-word: #c4d4b9;
+  --ghwt-diff-add-fg: #2a4428;
+  --ghwt-diff-add-border: rgba(71, 96, 67, 0.25);
+
+  --ghwt-diff-del-line: #ecdad5;
+  --ghwt-diff-del-num: #e3cac3;
+  --ghwt-diff-del-word: #dcb4aa;
+  --ghwt-diff-del-fg: #672923;
+  --ghwt-diff-del-border: rgba(152, 69, 59, 0.25);
+
+  --ghwt-diff-hunk-bg: #e0dad0;
+  --ghwt-diff-hunk-num: #d5cec2;
+
+  /* Syntax Highlighting */
+  --ghwt-syntax-comment: #635d54;
+  --ghwt-syntax-constant: #28537a;
+  --ghwt-syntax-entity: #5f437c;
+  --ghwt-syntax-storage: #33302b;
+  --ghwt-syntax-tag: #3b5f3a;
+  --ghwt-syntax-keyword: #953f36;
+  --ghwt-syntax-string: #2e4861;
+  --ghwt-syntax-variable: #874b27;
+  --ghwt-syntax-markup-list: #705020;
+
+  /* Contribution Calendar */
+  --ghwt-contrib-1: #ced7c8;
+  --ghwt-contrib-2: #9eb397;
+  --ghwt-contrib-3: #6e8d68;
+  --ghwt-contrib-4: #4b6845;
+
+  /* Header & Controls */
+  --ghwt-header-bg: #e4dfd5;
+  --ghwt-header-text: #33302b;
+  --ghwt-header-border: #d2cbbf;
+  --ghwt-legacy-header-bg: #36322d;
+  --ghwt-legacy-header-text: #f9f7f2;
+  --ghwt-legacy-header-hover: #ded7cc;
+  --ghwt-legacy-header-border: #26231f;
+  --ghwt-legacy-header-divider: #4f4a43;
+  --ghwt-legacy-search-bg: #2b2723;
+
+  --ghwt-btn-bg: #ebe6dc;
+  --ghwt-btn-hover: #e0dad0;
+  --ghwt-btn-active: #d4cdc1;
+  --ghwt-btn-border: #b6afa2;
+  --ghwt-counter-bg: rgba(51, 48, 43, 0.1);
+  --ghwt-counter-primary-bg: rgba(51, 48, 43, 0.22);
+
+  --ghwt-input-bg: #f7f4ee;
+  --ghwt-input-border: #898175;
+
+  /* Shadows */
+  --ghwt-shadow-sm: 0 1px 2px rgba(51, 48, 43, 0.06);
+  --ghwt-shadow-md: 0 4px 12px rgba(51, 48, 43, 0.09), 0 1px 3px rgba(51, 48, 43, 0.06);
+  --ghwt-shadow-lg: 0 10px 28px rgba(51, 48, 43, 0.14), 0 2px 8px rgba(51, 48, 43, 0.07);
+}

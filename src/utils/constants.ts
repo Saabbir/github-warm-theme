@@ -39,7 +39,7 @@ export const THEME_REGISTRY: Record<ThemeId, ThemeDefinition> = {
     name: 'Sepia',
     description: 'Classic warm reading experience with richer toasted paper tones.',
     colorScheme: 'light',
-    available: false,
+    available: true,
     palette: {
       mainBg: '#F2E8D5',
       secondaryBg: '#E7DAC2',
@@ -54,7 +54,7 @@ export const THEME_REGISTRY: Record<ThemeId, ThemeDefinition> = {
     name: 'Sandstone',
     description: 'Muted earthy neutrals with calm mineral accents.',
     colorScheme: 'light',
-    available: false,
+    available: true,
     palette: {
       mainBg: '#EFEBE4',
       secondaryBg: '#E4DFD5',
@@ -69,7 +69,7 @@ export const THEME_REGISTRY: Record<ThemeId, ThemeDefinition> = {
     name: 'Warm Dark',
     description: 'Deep espresso surfaces with soft cream typography.',
     colorScheme: 'dark',
-    available: false,
+    available: true,
     palette: {
       mainBg: '#1F1B18',
       secondaryBg: '#27221E',

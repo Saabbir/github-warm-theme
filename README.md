@@ -23,11 +23,11 @@ A lightweight Manifest V3 Chrome extension that transforms GitHub (`github.com` 
 
 ## Features
 
-- **Native-feeling Warm Paper Theme:** Overrides GitHub Primer CSS design tokens (`--bgColor-*`, `--fgColor-*`, `--borderColor-*`, `--button-*`, `--diffBlob-*`, and legacy `--color-*` aliases) alongside targeted component rules.
+- **Four Curated Warm Themes:** Switch live between **Warm Paper** (soft ivory), **Sepia** (classic toasted paper), **Sandstone** (muted earthy neutrals), and **Warm Dark** (deep espresso with cream typography).
+- **Native-feeling Primer Integration:** Overrides GitHub Primer CSS design tokens (`--bgColor-*`, `--fgColor-*`, `--borderColor-*`, `--button-*`, `--diffBlob-*`, and legacy `--color-*` aliases) alongside targeted component rules.
 - **Full GitHub Coverage:** Dashboard, repositories, file explorer, React & classic code viewer, pull requests, issues, discussions, commit history, branches/tags, search, settings, profiles, notifications, and GitHub Gists.
-- **Instant Toggle Without Page Reload:** Enable or disable the theme from the toolbar popup and watch open GitHub tabs update immediately via `chrome.storage.local` and runtime messaging.
+- **Instant Toggle & Theme Switching:** Enable, disable, or switch theme presets from the toolbar popup and watch open GitHub tabs update immediately without reloading, persisted via `chrome.storage.local`.
 - **SPA-Safe Dynamic Navigation:** Preserves theme state across Turbo (`turbo:load`, `turbo:render`, `turbo:frame-load`), PJAX, and History navigation with zero duplicate stylesheets and no subtree `MutationObserver` overhead.
-- **Extensible Theme Architecture:** Structured around a centralized `THEME_REGISTRY` and CSS variable layers so additional themes (`Sepia`, `Sandstone`, `Warm Dark`) can be added cleanly.
 
 ## Installation (Local Development)
 
@@ -83,6 +83,9 @@ github-warm-theme/
 │   │   │   ├── navigation.css
 │   │   │   └── repository.css
 │   │   ├── themes/
+│   │   │   ├── sandstone.css
+│   │   │   ├── sepia.css
+│   │   │   ├── warm-dark.css
 │   │   │   └── warm-paper.css
 │   │   ├── index.css
 │   │   └── variables.css

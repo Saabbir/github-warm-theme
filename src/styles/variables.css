@@ -26,10 +26,10 @@ html[data-gh-warm-theme] [data-dark-theme] {
   --bgColor-default: var(--ghwt-bg-main);
   --bgColor-muted: var(--ghwt-bg-secondary);
   --bgColor-inset: var(--ghwt-bg-inset);
-  --bgColor-emphasis: #443c34;
+  --bgColor-emphasis: var(--ghwt-bg-emphasis);
   --bgColor-disabled: var(--ghwt-bg-secondary);
-  --bgColor-neutral-muted: rgba(104, 95, 85, 0.14);
-  --bgColor-neutral-emphasis: var(--ghwt-text-secondary);
+  --bgColor-neutral-muted: var(--ghwt-neutral-muted);
+  --bgColor-neutral-emphasis: var(--ghwt-draft-btn);
   --bgColor-accent-muted: var(--ghwt-accent-subtle);
   --bgColor-accent-emphasis: var(--ghwt-accent-hover);
   --bgColor-success-muted: var(--ghwt-success-subtle);
@@ -37,19 +37,19 @@ html[data-gh-warm-theme] [data-dark-theme] {
   --bgColor-attention-muted: var(--ghwt-warning-subtle);
   --bgColor-attention-emphasis: var(--ghwt-warning);
   --bgColor-danger-muted: var(--ghwt-danger-subtle);
-  --bgColor-danger-emphasis: var(--ghwt-danger-fg);
+  --bgColor-danger-emphasis: var(--ghwt-danger-btn);
   --bgColor-done-muted: var(--ghwt-done-subtle);
-  --bgColor-done-emphasis: var(--ghwt-done-fg);
+  --bgColor-done-emphasis: var(--ghwt-done-btn);
   --bgColor-open-muted: var(--ghwt-success-subtle);
   --bgColor-open-emphasis: var(--ghwt-success-btn);
   --bgColor-closed-muted: var(--ghwt-danger-subtle);
-  --bgColor-closed-emphasis: var(--ghwt-danger-fg);
-  --bgColor-draft-muted: rgba(104, 95, 85, 0.14);
-  --bgColor-draft-emphasis: var(--ghwt-text-secondary);
+  --bgColor-closed-emphasis: var(--ghwt-danger-btn);
+  --bgColor-draft-muted: var(--ghwt-neutral-muted);
+  --bgColor-draft-emphasis: var(--ghwt-draft-btn);
   --bgColor-upsell-muted: var(--ghwt-done-subtle);
-  --bgColor-upsell-emphasis: var(--ghwt-done-fg);
+  --bgColor-upsell-emphasis: var(--ghwt-done-btn);
   --bgColor-severe-muted: var(--ghwt-danger-subtle);
-  --bgColor-severe-emphasis: var(--ghwt-danger-fg);
+  --bgColor-severe-emphasis: var(--ghwt-danger-btn);
   --bgColor-sponsors-muted: var(--ghwt-accent-subtle);
   --bgColor-sponsors-emphasis: var(--ghwt-accent-hover);
   --bgColor-transparent: transparent;
@@ -62,10 +62,10 @@ html[data-gh-warm-theme] [data-dark-theme] {
   --sideNav-bgColor-selected: var(--ghwt-bg-secondary);
   --menu-bgColor-active: var(--ghwt-bg-secondary);
   --timelineBadge-bgColor: var(--ghwt-bg-secondary);
-  --skeletonLoader-bgColor: rgba(104, 95, 85, 0.14);
+  --skeletonLoader-bgColor: var(--ghwt-neutral-muted);
   --overlay-bgColor: var(--ghwt-bg-elevated);
   --overlay-borderColor: var(--ghwt-border-strong);
-  --overlay-backdrop-bgColor: rgba(56, 51, 45, 0.36);
+  --overlay-backdrop-bgColor: var(--ghwt-backdrop);
 
   /* === Modern Primer Foreground Tokens === */
   --fgColor-default: var(--ghwt-text-primary);
@@ -93,18 +93,18 @@ html[data-gh-warm-theme] [data-dark-theme] {
   --borderColor-default: var(--ghwt-border);
   --borderColor-muted: var(--ghwt-border-muted);
   --borderColor-emphasis: var(--ghwt-border-strong);
-  --borderColor-translucent: rgba(56, 51, 45, 0.16);
-  --borderColor-neutral-muted: rgba(104, 95, 85, 0.24);
+  --borderColor-translucent: var(--ghwt-border-translucent);
+  --borderColor-neutral-muted: var(--ghwt-border-neutral-muted);
   --borderColor-neutral-emphasis: var(--ghwt-text-secondary);
-  --borderColor-accent-muted: rgba(182, 107, 69, 0.42);
+  --borderColor-accent-muted: var(--ghwt-accent-border);
   --borderColor-accent-emphasis: var(--ghwt-accent);
-  --borderColor-success-muted: rgba(102, 132, 93, 0.42);
+  --borderColor-success-muted: var(--ghwt-success-border);
   --borderColor-success-emphasis: var(--ghwt-success);
-  --borderColor-attention-muted: rgba(182, 138, 72, 0.45);
+  --borderColor-attention-muted: var(--ghwt-warning-border);
   --borderColor-attention-emphasis: var(--ghwt-warning);
-  --borderColor-danger-muted: rgba(184, 93, 80, 0.42);
+  --borderColor-danger-muted: var(--ghwt-danger-border);
   --borderColor-danger-emphasis: var(--ghwt-danger);
-  --borderColor-done-muted: rgba(117, 83, 143, 0.35);
+  --borderColor-done-muted: var(--ghwt-done-border);
   --borderColor-done-emphasis: var(--ghwt-done-fg);
   --focus-outlineColor: var(--ghwt-accent);
   --focus-outline-color: var(--ghwt-accent);
@@ -128,9 +128,9 @@ html[data-gh-warm-theme] [data-dark-theme] {
   --control-checked-borderColor-rest: var(--ghwt-accent-hover);
   --control-checked-fgColor-rest: var(--ghwt-text-on-accent);
   --control-transparent-bgColor-rest: transparent;
-  --control-transparent-bgColor-hover: rgba(104, 95, 85, 0.12);
-  --control-transparent-bgColor-active: rgba(104, 95, 85, 0.18);
-  --control-transparent-bgColor-selected: rgba(182, 107, 69, 0.14);
+  --control-transparent-bgColor-hover: var(--ghwt-neutral-hover);
+  --control-transparent-bgColor-active: var(--ghwt-neutral-active);
+  --control-transparent-bgColor-selected: var(--ghwt-accent-subtle);
   --controlKnob-bgColor-rest: var(--ghwt-bg-card);
   --controlKnob-bgColor-checked: var(--ghwt-bg-card);
   --controlTrack-bgColor-rest: var(--ghwt-bg-inset);
@@ -159,18 +159,18 @@ html[data-gh-warm-theme] [data-dark-theme] {
 
   --button-primary-bgColor-rest: var(--ghwt-success-btn);
   --button-primary-bgColor-hover: var(--ghwt-success-btn-hover);
-  --button-primary-bgColor-active: #3e5537;
-  --button-primary-bgColor-disabled: #9db097;
+  --button-primary-bgColor-active: var(--ghwt-success-btn-active);
+  --button-primary-bgColor-disabled: var(--ghwt-success-btn-disabled);
   --button-primary-fgColor-rest: var(--ghwt-text-on-accent);
   --button-primary-iconColor-rest: var(--ghwt-text-on-accent);
-  --button-primary-borderColor-rest: rgba(56, 51, 45, 0.22);
+  --button-primary-borderColor-rest: var(--ghwt-border-translucent);
 
   --button-danger-fgColor-rest: var(--ghwt-danger-fg);
   --button-danger-fgColor-hover: var(--ghwt-text-on-accent);
   --button-danger-fgColor-active: var(--ghwt-text-on-accent);
   --button-danger-bgColor-rest: var(--ghwt-btn-bg);
-  --button-danger-bgColor-hover: var(--ghwt-danger-fg);
-  --button-danger-bgColor-active: #89392f;
+  --button-danger-bgColor-hover: var(--ghwt-danger-btn);
+  --button-danger-bgColor-active: var(--ghwt-danger-btn-active);
   --button-danger-borderColor-rest: var(--ghwt-btn-border);
 
   --button-outline-fgColor-rest: var(--ghwt-accent-fg);
@@ -180,16 +180,16 @@ html[data-gh-warm-theme] [data-dark-theme] {
   --button-outline-bgColor-hover: var(--ghwt-accent-hover);
   --button-outline-bgColor-active: var(--ghwt-accent-fg-hover);
 
-  --buttonCounter-default-bgColor-rest: rgba(56, 51, 45, 0.1);
-  --buttonCounter-invisible-bgColor-rest: rgba(56, 51, 45, 0.1);
-  --buttonCounter-primary-bgColor-rest: rgba(56, 51, 45, 0.22);
+  --buttonCounter-default-bgColor-rest: var(--ghwt-counter-bg);
+  --buttonCounter-invisible-bgColor-rest: var(--ghwt-counter-bg);
+  --buttonCounter-primary-bgColor-rest: var(--ghwt-counter-primary-bg);
   --buttonKeybindingHint-default-bgColor-rest: var(--ghwt-bg-inset);
   --buttonKeybindingHint-default-fgColor-rest: var(--ghwt-text-secondary);
   --buttonKeybindingHint-invisible-bgColor-rest: var(--ghwt-bg-inset);
   --buttonKeybindingHint-invisible-fgColor-rest: var(--ghwt-text-secondary);
 
   /* === Navigation, Header, Counters & Tooltips === */
-  --counter-bgColor-muted: rgba(56, 51, 45, 0.1);
+  --counter-bgColor-muted: var(--ghwt-counter-bg);
   --counter-bgColor-emphasis: var(--ghwt-text-secondary);
   --counter-borderColor: transparent;
   --underlineNav-borderColor-active: var(--ghwt-accent);
@@ -203,7 +203,7 @@ html[data-gh-warm-theme] [data-dark-theme] {
   --headerSearch-borderColor: var(--ghwt-input-border);
   --tooltip-bgColor: var(--ghwt-legacy-header-bg);
   --tooltip-fgColor: var(--ghwt-legacy-header-text);
-  --avatar-shadow: 0 0 0 1px rgba(56, 51, 45, 0.16);
+  --avatar-shadow: 0 0 0 1px var(--ghwt-border-translucent);
   --avatar-bgColor: var(--ghwt-bg-inset);
   --avatarStack-fade-bgColor-default: var(--ghwt-bg-inset);
   --avatarStack-fade-bgColor-muted: var(--ghwt-bg-secondary);
@@ -228,14 +228,14 @@ html[data-gh-warm-theme] [data-dark-theme] {
   --codeMirror-selection-bgColor: var(--ghwt-code-selection);
   --codeMirror-cursor-fgColor: var(--ghwt-text-primary);
   --codeMirror-matchingBracket-fgColor: var(--ghwt-accent-fg);
-  --codeMirror-syntax-fgColor-comment: var(--color-prettylights-syntax-comment);
-  --codeMirror-syntax-fgColor-constant: var(--color-prettylights-syntax-constant);
-  --codeMirror-syntax-fgColor-entity: var(--color-prettylights-syntax-entity);
-  --codeMirror-syntax-fgColor-keyword: var(--color-prettylights-syntax-keyword);
-  --codeMirror-syntax-fgColor-storage: var(--color-prettylights-syntax-keyword);
-  --codeMirror-syntax-fgColor-string: var(--color-prettylights-syntax-string);
-  --codeMirror-syntax-fgColor-support: var(--color-prettylights-syntax-constant);
-  --codeMirror-syntax-fgColor-variable: var(--color-prettylights-syntax-variable);
+  --codeMirror-syntax-fgColor-comment: var(--ghwt-syntax-comment);
+  --codeMirror-syntax-fgColor-constant: var(--ghwt-syntax-constant);
+  --codeMirror-syntax-fgColor-entity: var(--ghwt-syntax-entity);
+  --codeMirror-syntax-fgColor-keyword: var(--ghwt-syntax-keyword);
+  --codeMirror-syntax-fgColor-storage: var(--ghwt-syntax-keyword);
+  --codeMirror-syntax-fgColor-string: var(--ghwt-syntax-string);
+  --codeMirror-syntax-fgColor-support: var(--ghwt-syntax-constant);
+  --codeMirror-syntax-fgColor-variable: var(--ghwt-syntax-variable);
 
   --diffBlob-additionLine-bgColor: var(--ghwt-diff-add-line);
   --diffBlob-additionLine-fgColor: var(--ghwt-text-primary);
@@ -281,7 +281,7 @@ html[data-gh-warm-theme] [data-dark-theme] {
   --shadow-floating-medium: var(--ghwt-shadow-md);
   --shadow-floating-large: var(--ghwt-shadow-lg);
 
-  /* === Legacy Primer Token Aliases (still used on Gists & older routes) === */
+  /* === Legacy Primer Token Aliases === */
   --color-canvas-default: var(--ghwt-bg-main);
   --color-canvas-overlay: var(--ghwt-bg-elevated);
   --color-canvas-inset: var(--ghwt-bg-inset);
@@ -292,7 +292,7 @@ html[data-gh-warm-theme] [data-dark-theme] {
   --color-fg-on-emphasis: var(--ghwt-text-on-accent);
   --color-border-default: var(--ghwt-border);
   --color-border-muted: var(--ghwt-border-muted);
-  --color-border-subtle: rgba(56, 51, 45, 0.14);
+  --color-border-subtle: var(--ghwt-border-translucent);
   --color-accent-fg: var(--ghwt-accent-fg);
   --color-accent-emphasis: var(--ghwt-accent-hover);
   --color-accent-muted: var(--ghwt-accent-muted);
@@ -308,14 +308,14 @@ html[data-gh-warm-theme] [data-dark-theme] {
   --color-danger-subtle: var(--ghwt-danger-subtle);
   --color-done-fg: var(--ghwt-done-fg);
   --color-done-subtle: var(--ghwt-done-subtle);
-  --color-neutral-muted: rgba(104, 95, 85, 0.14);
-  --color-neutral-subtle: rgba(104, 95, 85, 0.08);
+  --color-neutral-muted: var(--ghwt-neutral-muted);
+  --color-neutral-subtle: var(--ghwt-neutral-subtle);
   --color-header-bg: var(--ghwt-legacy-header-bg);
   --color-header-text: var(--ghwt-legacy-header-text);
-  --color-header-divider: #554c43;
+  --color-header-divider: var(--ghwt-legacy-header-divider);
   --color-header-logo: var(--ghwt-legacy-header-text);
-  --color-header-search-bg: #2f2923;
-  --color-header-search-border: #554c43;
+  --color-header-search-bg: var(--ghwt-legacy-search-bg);
+  --color-header-search-border: var(--ghwt-legacy-header-divider);
   --color-page-header-bg: var(--ghwt-bg-secondary);
   --color-btn-text: var(--ghwt-text-primary);
   --color-btn-bg: var(--ghwt-btn-bg);
@@ -346,20 +346,20 @@ html[data-gh-warm-theme] [data-dark-theme] {
   --color-shadow-medium: var(--ghwt-shadow-md);
   --color-shadow-large: var(--ghwt-shadow-lg);
 
-  /* === Syntax Highlighting (WCAG AA >= 4.7:1 on #F1EBDD) === */
-  --color-prettylights-syntax-comment: #6f665b;
-  --color-prettylights-syntax-constant: #24578a;
-  --color-prettylights-syntax-entity: #67438e;
-  --color-prettylights-syntax-storage-modifier-import: #38332d;
-  --color-prettylights-syntax-entity-tag: #3b6639;
-  --color-prettylights-syntax-keyword: #a33e33;
-  --color-prettylights-syntax-string: #2c4a6b;
-  --color-prettylights-syntax-variable: #954720;
-  --color-prettylights-syntax-brackethighlighter-unmatched: #a0463a;
-  --color-prettylights-syntax-markup-heading: #24578a;
-  --color-prettylights-syntax-markup-list: #734c18;
-  --color-prettylights-syntax-markup-italic: #38332d;
-  --color-prettylights-syntax-markup-bold: #38332d;
+  /* === Syntax Highlighting (Per-Theme Tokens) === */
+  --color-prettylights-syntax-comment: var(--ghwt-syntax-comment);
+  --color-prettylights-syntax-constant: var(--ghwt-syntax-constant);
+  --color-prettylights-syntax-entity: var(--ghwt-syntax-entity);
+  --color-prettylights-syntax-storage-modifier-import: var(--ghwt-syntax-storage);
+  --color-prettylights-syntax-entity-tag: var(--ghwt-syntax-tag);
+  --color-prettylights-syntax-keyword: var(--ghwt-syntax-keyword);
+  --color-prettylights-syntax-string: var(--ghwt-syntax-string);
+  --color-prettylights-syntax-variable: var(--ghwt-syntax-variable);
+  --color-prettylights-syntax-brackethighlighter-unmatched: var(--ghwt-danger-fg);
+  --color-prettylights-syntax-markup-heading: var(--ghwt-syntax-constant);
+  --color-prettylights-syntax-markup-list: var(--ghwt-syntax-markup-list);
+  --color-prettylights-syntax-markup-italic: var(--ghwt-text-primary);
+  --color-prettylights-syntax-markup-bold: var(--ghwt-text-primary);
   --color-prettylights-syntax-markup-inserted-text: var(--ghwt-diff-add-fg);
   --color-prettylights-syntax-markup-inserted-bg: var(--ghwt-diff-add-line);
   --color-prettylights-syntax-markup-deleted-text: var(--ghwt-diff-del-fg);

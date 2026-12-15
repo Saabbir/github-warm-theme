@@ -1,6 +1,6 @@
 # Chrome Web Store Listing — GitHub Warm Theme
 
-> Last Updated: 2026-12-12
+> Last Updated: 2026-12-15
 
 ## Store Listing
 
@@ -16,11 +16,11 @@ Transform GitHub into a warm, paper-inspired workspace with soft ivory surfaces,
 Applies a warm, paper-inspired Warm Paper colour theme to github.com and gist.github.com while preserving GitHub's layout, typography, and native functionality.
 
 FEATURES
-• Warm Paper Palette — Soft ivory backgrounds (#F7F3EB), muted parchment surfaces (#F0EADF), readable warm espresso text (#38332D), and terracotta accents (#B66B45).
+• 4 Warm Theme Presets — Switch live between Warm Paper (soft ivory), Sepia (toasted paper), Sandstone (earthy neutrals), and Warm Dark (deep espresso with soft cream text).
 • Full GitHub & Gist Coverage — Styles dashboards, repositories, file explorer, code viewer, pull request conversations and diffs, issues, discussions, commit history, search results, profiles, settings, notifications, and GitHub Gists.
-• Code & Diff Readability — Uses comfortable warm code backgrounds (#F1EBDD) with high-contrast syntax highlighting and muted sage/terracotta diff additions and deletions.
+• Code & Diff Readability — Uses comfortable warm code backgrounds with high-contrast syntax highlighting and muted sage/terracotta diff additions and deletions.
 • Dark-Mode Account Safe — Works cleanly whether your GitHub appearance is set to Light, Dark, or Auto, and restores your original GitHub appearance immediately when toggled off.
-• Instant Toolbar Toggle — Enable or disable the theme from the popup and see open GitHub tabs update immediately without reloading.
+• Instant Toolbar Toggle — Enable, disable, or switch themes from the popup and see open GitHub tabs update immediately without reloading.
 
 HOW TO USE
 1. Install the extension and open any page on github.com or gist.github.com.
@@ -36,7 +36,7 @@ PERMISSIONS
 SUPPORT
 Questions or bug reports: open an issue at https://github.com/Saabbir/github-warm-theme/issues or contact thesaabbir@gmail.com.
 
-Version 1.0.1 — Updated extension icon and promo assets for the Warm Paper theme.
+Version 1.1.0 — Added Sepia, Sandstone, and Warm Dark theme presets with live preset switching in the popup.
 
 **Category**
 Developer Tools
@@ -112,5 +112,6 @@ English
 
 | Version | Date | Changes | Status |
 |---|---|---|---|
-| 1.0.1 | 2026-12-12 | Updated toolbar/store icons to warm parchment GitHub mark and regenerated promo assets. | Ready for Upload |
+| 1.1.0 | 2026-12-15 | Implemented Sepia, Sandstone, and Warm Dark presets with live popup switching and per-theme syntax highlighting tokens. | Ready for Upload |
+| 1.0.1 | 2026-12-12 | Updated toolbar/store icons to warm parchment GitHub mark and regenerated promo assets. | Published |
 | 1.0.0 | 2026-12-11 | Initial release featuring the Warm Paper theme, instant popup toggle, SPA navigation support, and high-contrast dark-mode isolation. | Superseded |

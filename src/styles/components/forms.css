@@ -80,7 +80,7 @@ html[data-gh-warm-theme] .btn-primary,
 html[data-gh-warm-theme] .Button--primary {
   background-color: var(--ghwt-success-btn);
   color: var(--ghwt-text-on-accent);
-  border-color: rgba(56, 51, 45, 0.16);
+  border-color: var(--ghwt-border-translucent);
 }
 
 html[data-gh-warm-theme] .btn-primary:hover,
@@ -97,9 +97,9 @@ html[data-gh-warm-theme] .Button--danger {
 
 html[data-gh-warm-theme] .btn-danger:hover,
 html[data-gh-warm-theme] .Button--danger:hover {
-  background-color: var(--ghwt-danger-fg);
+  background-color: var(--ghwt-danger-btn);
   color: var(--ghwt-text-on-accent);
-  border-color: var(--ghwt-danger-fg);
+  border-color: var(--ghwt-danger-btn);
 }
 
 html[data-gh-warm-theme] .btn-outline,

@@ -10,14 +10,21 @@ import { detectGitHubPageType, isGitHubHost } from '../src/content/github-detect
 import { DEFAULT_SETTINGS, normalizeSettings } from '../src/utils/storage';
 
 describe('constants & theme registry', () => {
-  it('registers warm-paper as default and currently available theme', () => {
+  it('registers all four warm themes and defaults to warm-paper', () => {
     expect(DEFAULT_THEME_ID).toBe('warm-paper');
     expect(isSupportedThemeId('warm-paper')).toBe(true);
-    expect(isSupportedThemeId('sepia')).toBe(false);
+    expect(isSupportedThemeId('sepia')).toBe(true);
+    expect(isSupportedThemeId('sandstone')).toBe(true);
+    expect(isSupportedThemeId('warm-dark')).toBe(true);
     expect(isSupportedThemeId('unknown')).toBe(false);
 
     const available = getAvailableThemes();
-    expect(available.map((t) => t.id)).toEqual(['warm-paper']);
+    expect(available.map((t) => t.id)).toEqual([
+      'warm-paper',
+      'sepia',
+      'sandstone',
+      'warm-dark',
+    ]);
 
     const registered = getAllRegisteredThemes();
     expect(registered.map((t) => t.id)).toEqual([
@@ -36,16 +43,24 @@ describe('storage normalization', () => {
     expect(normalizeSettings({ enabled: 'yes', selectedTheme: 'invalid' })).toEqual(
       DEFAULT_SETTINGS,
     );
-    expect(normalizeSettings({ enabled: false, selectedTheme: 'sepia' })).toEqual({
+    expect(normalizeSettings({ enabled: false, selectedTheme: 'unknown-preset' })).toEqual({
       enabled: false,
       selectedTheme: 'warm-paper',
     });
   });
 
-  it('preserves valid stored preferences', () => {
+  it('preserves valid stored preferences including preset selection', () => {
     expect(normalizeSettings({ enabled: false, selectedTheme: 'warm-paper' })).toEqual({
       enabled: false,
       selectedTheme: 'warm-paper',
+    });
+    expect(normalizeSettings({ enabled: true, selectedTheme: 'sepia' })).toEqual({
+      enabled: true,
+      selectedTheme: 'sepia',
+    });
+    expect(normalizeSettings({ enabled: true, selectedTheme: 'warm-dark' })).toEqual({
+      enabled: true,
+      selectedTheme: 'warm-dark',
     });
   });
 });
